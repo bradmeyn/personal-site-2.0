@@ -1,0 +1,10 @@
+---
+import ToolPage from "@/components/tools/tool-page.astro";
+import SavingsCalculator from "@/components/tools/savings-calculator.svelte";
+---
+
+<ToolPage
+  slug="savings-calculator"
+  description="Free savings and FIRE calculator. Project compound growth with regular contributions, see when you'll reach a savings goal, and work out your financial independence number.">
+  <SavingsCalculator client:load />
+</ToolPage>

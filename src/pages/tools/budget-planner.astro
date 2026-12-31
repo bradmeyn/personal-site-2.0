@@ -1,0 +1,10 @@
+---
+import ToolPage from "@/components/tools/tool-page.astro";
+import BudgetPlanner from "@/components/tools/budget-planner.svelte";
+---
+
+<ToolPage
+  slug="budget-planner"
+  description="Free personal budget planner. Enter income and expenses at any frequency, see what's left over each week, month or year, and download it as a CSV. Saved privately in your browser.">
+  <BudgetPlanner client:load />
+</ToolPage>

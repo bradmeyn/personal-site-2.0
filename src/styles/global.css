@@ -365,3 +365,44 @@ pre::-webkit-scrollbar-thumb {
     transition: none;
   }
 }
+
+/* Tools ------------------------------------------------------------------------
+   Form controls for the calculators. Native elements, styled to sit on the
+   raised surface with the same hairline borders as everything else. */
+
+@utility field-label {
+  @apply mb-1.5 block text-xs text-muted;
+}
+
+@utility field {
+  @apply h-10 w-full rounded-lg border border-line-strong bg-raised px-3 text-sm text-fg tabular-nums transition-colors outline-none placeholder:text-faint hover:border-white/25 focus:border-accent;
+}
+
+@utility tool-card {
+  @apply rounded-xl border border-line-strong bg-surface p-5 sm:p-6;
+}
+
+select.field {
+  appearance: none;
+  padding-right: 2rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23879499' stroke-width='1.5'%3E%3Cpath d='m3 4.5 3 3 3-3'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+}
+
+select.field option {
+  background: var(--color-raised);
+}
+
+input[type="range"].range {
+  width: 100%;
+  cursor: pointer;
+  accent-color: var(--color-accent);
+}
+
+input[type="checkbox"].check {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+  accent-color: var(--color-accent);
+}

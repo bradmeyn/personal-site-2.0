@@ -1,0 +1,11 @@
+---
+import ToolPage from "@/components/tools/tool-page.astro";
+import IncomeTaxCalculator from "@/components/tools/income-tax-calculator.svelte";
+import { CURRENT_FINANCIAL_YEAR } from "@/lib/tools/tax-rates";
+---
+
+<ToolPage
+  slug="income-tax-calculator"
+  description={`Free Australian income tax calculator for ${CURRENT_FINANCIAL_YEAR}. Estimate income tax, the Medicare levy and surcharge, HELP repayments and your take-home pay.`}>
+  <IncomeTaxCalculator client:load />
+</ToolPage>

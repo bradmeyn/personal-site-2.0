@@ -1,0 +1,33 @@
+---
+import PageLayout from "@/components/common/page-layout.astro";
+import { TOOLS } from "@/constants/tools";
+---
+
+<PageLayout
+  title="Tools"
+  description="Free personal finance calculators: savings and FIRE projections, a budget planner and an Australian income tax estimator. They run in your browser.">
+  <section class="container pt-16 pb-20 sm:pt-24">
+    <h1 class="display text-4xl leading-tight sm:text-5xl">Tools</h1>
+    <p class="mt-5 max-w-[56ch] text-lg leading-relaxed text-muted">
+      Small finance calculators I've built. They run entirely in your browser, so nothing you enter leaves your
+      device.
+    </p>
+
+    <ul class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        TOOLS.map((tool) => (
+          <li>
+            <a
+              href={`/tools/${tool.slug}/`}
+              class="group flex h-full flex-col rounded-xl border border-line-strong bg-surface p-6 transition-colors hover:border-white/25 hover:bg-raised">
+              <span class="font-mono text-[11px] tracking-wide text-faint uppercase">{tool.tag}</span>
+              <h2 class="display mt-3 text-lg text-fg">{tool.name}</h2>
+              <p class="mt-2 grow text-sm leading-relaxed text-muted">{tool.summary}</p>
+              <span class="mt-6 text-sm text-fg transition-colors group-hover:text-accent">Open tool →</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</PageLayout>
