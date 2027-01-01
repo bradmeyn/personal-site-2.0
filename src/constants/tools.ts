@@ -8,6 +8,12 @@ export type Tool = {
 
 export const TOOLS: Tool[] = [
   {
+    slug: "market-returns",
+    name: "Share market returns",
+    summary: "Every calendar year of Australian and international share returns since 1970, and what they add up to.",
+    tag: "Market history",
+  },
+  {
     slug: "savings-calculator",
     name: "Savings & FIRE calculator",
     summary: "Project how savings grow, see when you'll hit a goal, or work out your FIRE number.",

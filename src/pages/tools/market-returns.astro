@@ -1,0 +1,11 @@
+---
+import ToolPage from "@/components/tools/tool-page.astro";
+import MarketReturns from "@/components/tools/market-returns.svelte";
+import { FIRST_YEAR, LAST_YEAR } from "@/lib/tools/market-returns";
+---
+
+<ToolPage
+  slug="market-returns"
+  description={`Calendar-year returns for Australian and international shares from ${FIRST_YEAR} to ${LAST_YEAR}: annualised returns over 3, 5, 10 and 30 years, the best and worst years, and how often markets went up.`}>
+  <MarketReturns client:load />
+</ToolPage>
