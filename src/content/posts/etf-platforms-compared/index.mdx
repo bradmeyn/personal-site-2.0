@@ -1,0 +1,77 @@
+---
+title: "Buying ETFs in Australia: Five Platforms Compared"
+outline: "Betashares Direct, Vanguard, Stake, CMC Invest and CommSec: what each charges to buy and sell ETFs, what that is as a percentage of your trade, and whether you own your shares through CHESS."
+tags: ["investing", "finance", "etfs"]
+date: 2027-01-01
+---
+
+import BrokerageTable from "@/components/posts/brokerage-table.astro";
+import BrokerageCalculator from "@/components/islands/brokerage-calculator.svelte";
+
+If you buy an ETF every month or two, brokerage is the one cost you pay every time. On a $500 purchase, a $5 fee is 1% gone before the market has moved. An ETF charging 0.07% a year would take fourteen years to cost you the same.
+
+Australian platforms have been racing each other toward zero, so it's worth checking what you're actually paying. Here are five of the most popular places to buy ASX-listed ETFs, what each one charges, and one difference that matters more than it looks: whether you own the shares in your own name.
+
+## The five platforms
+
+**Betashares Direct** charges nothing to buy or sell any ASX-listed ETF or share, not only Betashares' own funds. It makes money elsewhere, including by keeping the interest on cash sitting uninvested in your account.
+
+**Vanguard Personal Investor** charges nothing to buy Vanguard ETFs and $9 to sell them. It only offers Vanguard's own ETFs, so it suits you if VAS, VGS or one of the diversified funds is all you want. ASX shares cost $9 each way, plus a 0.10% yearly account fee.
+
+**Stake** charges a flat $3 a trade, whether you're buying $500 or $30,000. Above $30,000 it's 0.01% of the trade.
+
+**CMC Invest** gives you one free buy of up to $1,000 per ETF per day. Every other trade, including every sale, costs $11 or 0.10%, whichever is higher.
+
+**CommSec** charges $5 for trades up to $1,000, then steps up: $10 to $3,000, $19.95 to $10,000, $29.95 to $25,000, and 0.12% above that. Those rates also need your trades to settle through a CommBank account.
+
+## What a purchase costs
+
+Here's the brokerage on a single buy at a few common amounts, in dollars and as a share of what you're investing:
+
+<BrokerageTable />
+
+A few things stand out:
+
+- **Under $1,000**, Betashares, Vanguard and CMC are all free. Stake's $3 is 0.3% to 0.6% of the trade, and CommSec's $5 is 0.5% to 1%.
+- **In the middle**, from about $2,000 to $25,000, the flat fees pull ahead. Stake's $3 on a $5,000 buy is 0.06%, compared with $11 at CMC and $19.95 at CommSec.
+- **Selling** changes the picture. Vanguard charges $9 to sell, CMC charges its full rate, and the rest charge what they charge to buy. Betashares stays at $0.
+
+Plug in your own numbers. Tick "every month" to see what a regular investing habit costs over a year:
+
+<BrokerageCalculator client:visible />
+
+## CHESS sponsored or custodial?
+
+This is the part most comparisons skip, and it's the main way these five actually differ.
+
+**CHESS** is the ASX's register of who owns what. When a broker is *CHESS sponsored*, your ETFs are recorded there in your own name, under a Holder Identification Number (HIN) that's unique to you. Stake, CMC Invest and CommSec all work this way. If you leave, you can move the holdings to another broker by quoting your HIN. If the broker went under, the register would still show the shares as yours.
+
+**Custodial** platforms hold everything in the name of a custodian instead. It's a big bank that keeps clients' assets separate from the platform's own money: Citigroup for Betashares Direct and JPMorgan for Vanguard. You're still the *beneficial owner*. The dividends, franking credits and tax are yours, just as if you held the units directly. You just don't get a HIN, and you can only buy or sell through that platform.
+
+Neither is unsafe. Custodial holdings are legally yours and held apart from the platform's balance sheet. The trade-offs are practical:
+
+- **Leaving.** Moving CHESS holdings between brokers is routine. Leaving a custodial platform means selling, or transferring out, which can take longer and may cost a fee. Selling could also trigger capital gains tax.
+- **If something goes wrong.** With CHESS, ownership is on the ASX register. With a custodian, getting your assets back would run through the custodian and an administrator. Your shares wouldn't be lost, but it would be slower and messier.
+- **What you get in exchange.** The two custodial platforms here are also the two with $0 brokerage on buys, and custody makes lower minimums possible: Vanguard lets you start with $200, while a first purchase of any ASX holding through a CHESS broker usually has to be at least $500.
+
+## Costs that aren't brokerage
+
+Brokerage is only one cost, and it's the easiest one to see. Also look at:
+
+- **The ETF's own management fee.** It's charged inside the fund, the same whichever platform you buy through.
+- **Interest on your cash.** Several platforms keep some or all of the interest on uninvested cash. If you park money there between purchases, that's a real cost.
+- **The bid–ask spread.** You buy at the ask price and sell at the bid. It's small for big, popular ETFs and wider for small or niche ones, on every platform.
+- **Conditions on the headline price.** CommSec's rates need a CommBank account, CMC's free buy is once per ETF per day, and Vanguard only sells Vanguard ETFs.
+
+## Which one?
+
+It depends on how you invest:
+
+- **Small regular purchases** of a few hundred dollars: Betashares Direct and Vanguard are free to buy. CMC is free too if each buy is under $1,000.
+- **Larger, less frequent purchases** where you want CHESS: Stake's flat $3 is hard to beat.
+- **You want your holdings under your own HIN**: Stake, CMC Invest or CommSec.
+- **You already bank with CommBank** and value having everything in one place: CommSec, accepting higher brokerage on small trades.
+
+Whichever you choose, the gap between these platforms is a few dollars a trade. The choices that matter far more are what you buy, how little you pay for it each year, and sticking with it.
+
+_Fees were checked on each platform's website on 1 January 2027 and do change, so confirm them before you sign up: [Betashares Direct](https://www.betashares.com.au/direct/faq), [Vanguard](https://www.vanguard.com.au/personal/invest-with-us/fees-and-costs), [Stake](https://hellostake.com/au/pricing), [CMC Invest](https://www.cmcmarkets.com/en-au/stockbroking/pricing), [CommSec](https://www.commsec.com.au/support/rates-and-fees.html). This is general information, not financial advice._
